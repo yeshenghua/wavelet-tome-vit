@@ -1,0 +1,27 @@
+# Core
+torch
+torchvision
+torchaudio
+
+# Vision models
+timm
+einops
+
+# Wavelet transforms
+PyWavelets
+
+# Utils
+numpy
+matplotlib
+seaborn
+scipy
+tqdm
+rich
+pyyaml
+
+# Logging / experiment tracking (二选一或都装)
+tensorboard
+wandb
+
+# Optional: metrics / small tools
+scikit-learn

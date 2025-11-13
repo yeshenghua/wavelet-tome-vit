@@ -1,0 +1,26 @@
+name: wavelet-tome-vit
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - torchaudio
+  - cudatoolkit  # 如果用 GPU，可改成具体版本，比如 11.8
+  - pip
+  - pip:
+      - timm
+      - einops
+      - PyWavelets
+      - numpy
+      - matplotlib
+      - seaborn
+      - scipy
+      - tqdm
+      - rich
+      - pyyaml
+      - tensorboard
+      - wandb
+      - scikit-learn
